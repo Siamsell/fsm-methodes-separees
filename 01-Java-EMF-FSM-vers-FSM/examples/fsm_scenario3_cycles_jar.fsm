@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fsm:Automaton xmi:version="2.0"
+    xmlns:xmi="http://www.omg.org/XMI"
+    xmlns:fsm="platform:/resource/fsm/models/FiniteStateMachine.ecore"
+    name="Scenario3_Cycles_JAR">
+
+  <states name="S1" isInitial="true" isFinal="false" representer="false">
+    <outgoingTransitions name="t1" garde="false" targetState="//@states.1"/>
+  </states>
+
+  <states name="S2" isInitial="false" isFinal="false" representer="false">
+    <outgoingTransitions name="t2" garde="false" targetState="//@states.0"/>
+    <outgoingTransitions name="t3" garde="true" targetState="//@states.2"/>
+  </states>
+
+  <states name="S3" isInitial="false" isFinal="true" representer="false"/>
+
+  <states name="S4" isInitial="false" isFinal="false" representer="false">
+    <outgoingTransitions name="t4" garde="false" targetState="//@states.4"/>
+  </states>
+
+  <states name="S5" isInitial="false" isFinal="false" representer="false">
+    <outgoingTransitions name="t5" garde="true" targetState="//@states.3"/>
+  </states>
+</fsm:Automaton>

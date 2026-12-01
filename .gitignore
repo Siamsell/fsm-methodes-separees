@@ -1,0 +1,9 @@
+# Eclipse / Modelio workspace files are generated locally.
+.metadata/
+.settings/
+bin/
+target/
+*.aird
+*.log
+resultat*.fsm
+*_accessible.fsm
