@@ -6,7 +6,7 @@ Ce dépôt présente les méthodes FSM→FSM et FSM→UML, leurs variantes et un
 
 | Méthode | Source → cible | Technologie | Résultat |
 |---|---|---|---|
-| [01 — Java/EMF](01-Java-EMF-FSM-vers-FSM/README.md) | FSM → FSM | Java, EMF, Runnable JAR | Nouvel automate FSM ne contenant que les états accessibles |
+| [01 — Java/EMF](01-Java-EMF-FSM-vers-FSM/README.md) | FSM → FSM | Java, EMF, Runnable JAR | FSM filtré et résumé dans la console; visualisation UML dans Modelio avec la méthode 03 |
 | [02 — Modelio](02-Modelio-FSM-vers-UML/README.md) | FSM → UML | Macro Jython et API Modelio | Machine à états UML et diagramme dans Modelio |
 | [03 — Intégration](03-Integration-JAR-vers-Modelio/README.md) | FSM → FSM → UML | JAR puis macro Modelio | Résultat filtré représenté en UML |
 | [04 — Module Java Modelio](04-Module-Java-Modelio-FSM-vers-UML/README.md) | FSM/XMI → UML | Module Java Modelio 5.4 | Commande intégrée, machine et diagramme UML |
@@ -15,7 +15,9 @@ Ce dépôt présente les méthodes FSM→FSM et FSM→UML, leurs variantes et un
 
 ### Java/EMF : transformation FSM vers FSM
 
-Le modèle d'entrée et le modèle de sortie sont conformes au même métamodèle Ecore. Le programme charge l'instance XMI, parcourt le graphe depuis l'état initial et enregistre un nouvel XMI conforme au métamodèle FSM. C'est une transformation de modèles endogène. Elle convient si le livrable attendu est un fichier FSM exploitable par les outils EMF.
+Le modèle d'entrée et le modèle de sortie sont conformes au même métamodèle Ecore. Le programme charge l'instance XMI, parcourt le graphe depuis l'état initial et enregistre un nouvel XMI conforme au métamodèle FSM. C'est une transformation de modèles endogène.
+
+Le JAR affiche dans la console le nombre d'états conservés et le chemin du fichier produit. Pour visualiser le résultat dans Modelio sous forme de machine et de diagramme UML, utiliser ensuite la méthode 03, qui intègre le JAR avec Modelio.
 
 ### Modelio : transformation FSM vers UML
 
