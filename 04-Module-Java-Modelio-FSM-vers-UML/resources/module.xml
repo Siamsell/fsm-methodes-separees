@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module id="FSMAccessibilite"
+        class="org.fsmaccessibilite.module.FsmAccessibiliteModule"
+        binaryversion="5.4.00"
+        version="0.1.00"
+        schema-level="2"
+        uid="8c760abd-837b-4db1-bbf2-57965444ad47">
+    <ClassPath>
+        <PathEntry path="bin/fsm-accessibilite-module.jar" />
+    </ClassPath>
+    <Gui>
+        <Commands>
+            <Command id="TransformAccessibleFsm"
+                     label="Transformer un FSM en machine UML accessible"
+                     tooltip="Choisir un fichier FSM/XMI, calculer les etats accessibles et ouvrir le diagramme UML"
+                     modify-model="true">
+                <Scope metaclass="Standard.Package" />
+                <Handler class="org.fsmaccessibilite.module.TransformFsmCommand" />
+            </Command>
+        </Commands>
+        <ContextualMenu>
+            <CommandRef refid="TransformAccessibleFsm" />
+        </ContextualMenu>
+    </Gui>
+</Module>
