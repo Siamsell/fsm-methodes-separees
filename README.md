@@ -1,7 +1,7 @@
 # Projet : transformations d'automates finis
 
-Ce dépôt présente les méthodes FSM→FSM et FSM→UML, leurs variantes et une comparaison.
-
+Ce dépôt présente les méthodes FSM→FSM et FSM→UML, leurs variantes et une comparaison ( Modelio).
+.
 ## Choix rapides
 
 | Méthode | Source → cible | Technologie | Résultat |
