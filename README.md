@@ -108,4 +108,3 @@ Consulter le README de chaque méthode pour les prérequis, les étapes, les exe
 - `02-Modelio-FSM-vers-UML/` : macros Modelio, Ecore de référence et exemples FSM.
 - `03-Integration-JAR-vers-Modelio/` : macro qui enchaîne le JAR et la création UML.
 - `04-Module-Java-Modelio-FSM-vers-UML/` : code et archive `.jmdac` du module Modelio.
-- `rapport/` : source LaTeX, logo Modelio et captures PNG utilisées dans le rapport.
