@@ -1,14 +1,22 @@
-# Transformations d'automates finis (FSM)
+<p align="center">
+  <img src="images/logo.png" alt="Logo Modelio" width="110">
+</p>
 
-Ce dépôt compare plusieurs méthodes d'analyse et de transformation d'un automate fini contenant éventuellement des états inaccessibles. Les essais utilisent **Modelio Open Source 5.4.01** sous Windows.
+<h1 align="center"><span style="color:#E30613;">Transformations d'automates finis (FSM)</span></h1>
 
-<p><img src="images/logo.png" alt="Logo Modelio" width="110"></p>
+<p align="center">
+  <strong>Modelio Open Source 5.4.01</strong> · Windows 10 · 4 méthodes comparées
+</p>
 
-## Objectif
+---
+
+Ce dépôt compare plusieurs méthodes d'analyse et de transformation d'un automate fini contenant éventuellement des états inaccessibles.
+
+## <span style="color:#E30613;">Objectif</span>
 
 À partir d'une instance FSM conforme au métamodèle Ecore, le projet calcule les états accessibles depuis l'état initial. Selon la méthode, le résultat est un rapport d'analyse, un nouveau fichier FSM filtré ou une machine à états UML créée dans Modelio.
 
-## Les quatre méthodes
+## <span style="color:#E30613;">Les quatre méthodes</span>
 
 | Méthode | Entrée → résultat | Catégorie | Technologie et état |
 |---|---|---|---|
@@ -19,18 +27,18 @@ Ce dépôt compare plusieurs méthodes d'analyse et de transformation d'un autom
 
 ### Catégorisation
 
-- **Analyse par macro :** calcule et affiche les états accessibles et inaccessibles; elle ne produit pas, à elle seule, un nouvel automate.
+- **Analyse par macro :** calcule et affiche les états accessibles et inaccessibles ; elle ne produit pas, à elle seule, un nouvel automate.
 - **Transformation endogène FSM→FSM :** l'entrée et la sortie sont conformes au même métamodèle Ecore.
 - **Transformation exogène FSM→UML :** le modèle FSM source et le modèle UML cible relèvent de métamodèles différents.
 - **Chaîne JAR→Modelio :** enchaîne une transformation endogène FSM→FSM et une transformation exogène FSM→UML.
 
-## Règle d'accessibilité commune
+## <span style="color:#E30613;">Règle d'accessibilité commune</span>
 
 Le calcul part de l'unique état marqué initial et suit les transitions dans leur sens. Un état est accessible s'il existe un chemin depuis l'état initial jusqu'à lui. Une transition sortant d'un état inaccessible ne rend pas cet état accessible, même si elle pointe vers un état accessible.
 
-**Limite commune :** les gardes booléennes ne sont pas évaluées. Le calcul considère toutes les transitions présentes dans le graphe. Les fichiers source doivent respecter la structure FSM/XMI attendue et contenir un état initial.
+> **Limite commune :** les gardes booléennes ne sont pas évaluées. Le calcul considère toutes les transitions présentes dans le graphe. Les fichiers source doivent respecter la structure FSM/XMI attendue et contenir un état initial.
 
-## Environnement et utilisation
+## <span style="color:#E30613;">Environnement et utilisation</span>
 
 - **Modelio :** Open Source 5.4.01, build `202312071609`, Windows 10 x86_64.
 - **Macros :** placer les scripts `.py` dans le dossier `macros` du workspace et les référencer dans `.catalog`. Utiliser le même workspace après redémarrage.
@@ -41,7 +49,7 @@ java -jar "chemin\fsm-accessibilite.jar" "chemin\entree.fsm" "chemin\sortie.fsm"
 ```
 
 - **Module Java Modelio :** ajouter `FSMAccessibilite_0.1.00.jmdac` au catalogue des modules, le déployer dans le projet, puis lancer la commande depuis le menu contextuel du paquet UML cible.
-- **Compilation du module :** le projet fournit `build.cmd`; Maven n'est pas utilisé.
+- **Compilation du module :** le projet fournit `build.cmd` ; Maven n'est pas utilisé.
 
 Consulter le README de chaque méthode pour les prérequis, les étapes, les exemples et les résultats attendus.
 
@@ -50,10 +58,10 @@ Consulter le README de chaque méthode pour les prérequis, les étapes, les exe
 - **Ecore** décrit la structure des automates FSM : automate, états, état initial et transitions.
 - **XMI** sérialise une instance concrète conforme à ce métamodèle.
 - **Macros Jython et API Modelio** lisent le FSM et créent les éléments UML dans le projet Modelio.
-- **Java/EMF** charge et enregistre les instances FSM; le JAR exécute la transformation FSM→FSM.
+- **Java/EMF** charge et enregistre les instances FSM ; le JAR exécute la transformation FSM→FSM.
 - **Module Java `.jmdac`** ajoute une commande de transformation directement au menu contextuel de Modelio.
 
-##  captures
+## <span style="color:#E30613;">Captures</span>
 
 ### Quelques résultats
 
@@ -73,11 +81,10 @@ Consulter le README de chaque méthode pour les prérequis, les étapes, les exe
 
 ![Console du JAR et nombre d'états conservés](images/jar-console.png)
 
-## Organisation du dépôt
+## <span style="color:#E30613;">Organisation du dépôt</span>
 
 - `01-Java-EMF-FSM-vers-FSM/` : métamodèle, code Java/EMF, JAR et exemples.
 - `02-Modelio-FSM-vers-UML/` : macros Modelio, Ecore de référence et exemples FSM.
 - `03-Integration-JAR-vers-Modelio/` : macro qui enchaîne le JAR et la création UML.
 - `04-Module-Java-Modelio-FSM-vers-UML/` : code et archive `.jmdac` du module Modelio.
 - `rapport/` : source LaTeX, logo Modelio et captures PNG utilisées dans le rapport.
-
