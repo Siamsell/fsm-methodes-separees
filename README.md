@@ -2,7 +2,7 @@
 
 Ce dépôt compare plusieurs méthodes d'analyse et de transformation d'un automate fini contenant éventuellement des états inaccessibles. Les essais utilisent **Modelio Open Source 5.4.01** sous Windows.
 
-<p><img src="rapport/modelio-logo.png" alt="Logo Modelio" width="110"></p>
+<p><img src="images/logo.png" alt="Logo Modelio" width="110"></p>
 
 ## Objectif
 
@@ -55,25 +55,25 @@ Consulter le README de chaque méthode pour les prérequis, les étapes, les exe
 
 ## Rapport et captures
 
-Le [rapport LaTeX](rapport/rapport_modelio_fsm.tex) et toutes ses images se trouvent dans [`rapport/`](rapport/). Les fichiers PNG sont à côté du `.tex`, sans sous-dossier d'images. Le rapport inclut la version Modelio, les étapes d'installation, les composants, la classification, les limites et les résultats des quatre méthodes.
+Le [rapport LaTeX](rapport/rapport_modelio_fsm.tex) et toutes ses images se trouvent dans [`rapport/`](images/). Les fichiers PNG sont à côté du `.tex`, sans sous-dossier d'images. Le rapport inclut la version Modelio, les étapes d'installation, les composants, la classification, les limites et les résultats des quatre méthodes.
 
 ### Quelques résultats
 
 **Analyse des états accessibles et inaccessibles :**
 
-![Console Modelio : états accessibles et inaccessibles](rapport/macro-analyse.png)
+![Console Modelio : états accessibles et inaccessibles](images/macro-analyse.png)
 
 **Exécution du module Java Modelio :**
 
-![Confirmation de la transformation par le module Java](rapport/module-javar.png)
+![Confirmation de la transformation par le module Java](images/module-javar.png)
 
 **Résultat de la transformation JAR affiché dans Modelio :**
 
-![Automate accessible après transformation](rapport/fsm-apres.png)
+![Automate accessible après transformation](images/fsmj-apres.png)
 
 **Sortie de la transformation Java/EMF :**
 
-![Console du JAR et nombre d'états conservés](rapport/jar-console.png)
+![Console du JAR et nombre d'états conservés](images/jar-console.png)
 
 ## Organisation du dépôt
 
