@@ -83,6 +83,3 @@ Le [rapport LaTeX](rapport/rapport_modelio_fsm.tex) et toutes ses images se trou
 - `04-Module-Java-Modelio-FSM-vers-UML/` : code et archive `.jmdac` du module Modelio.
 - `rapport/` : source LaTeX, logo Modelio et captures PNG utilisées dans le rapport.
 
-## Limites et suite du travail
-
-Les gardes ne sont pas évaluées et l'algorithme suppose un état initial unique. Les détails de représentation dépendent du mapping FSM→UML; par exemple, un état FSM final qui a des transitions sortantes ne peut pas être traduit directement en sommet final UML. Une évolution possible est d'évaluer les gardes et d'ajouter davantage de tests sur des instances variées.
