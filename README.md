@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/logo.png" alt="Transformations d'automates finis (FSM)" width="600">
+  <img src="images/logo.png" alt="Transformations d'automates finis (FSM)" width="300">
 </p>
 
 <p align="center">
