@@ -53,9 +53,7 @@ Consulter le README de chaque méthode pour les prérequis, les étapes, les exe
 - **Java/EMF** charge et enregistre les instances FSM; le JAR exécute la transformation FSM→FSM.
 - **Module Java `.jmdac`** ajoute une commande de transformation directement au menu contextuel de Modelio.
 
-## Rapport et captures
-
-Le [rapport LaTeX](rapport/rapport_modelio_fsm.tex) et toutes ses images se trouvent dans [`rapport/`](images/). Les fichiers PNG sont à côté du `.tex`, sans sous-dossier d'images. Le rapport inclut la version Modelio, les étapes d'installation, les composants, la classification, les limites et les résultats des quatre méthodes.
+##  captures
 
 ### Quelques résultats
 
